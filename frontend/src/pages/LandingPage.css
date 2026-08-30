@@ -1,0 +1,177 @@
+/* frontend/src/pages/LandingPage.css */
+
+.landing-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+.landing-header {
+  height: 72px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0f1f3;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.landing-header-container {
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.landing-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.625rem;
+  font-weight: 800;
+  color: #111827;
+  text-decoration: none;
+  letter-spacing: -0.025em;
+}
+
+.landing-brand .brand-icon {
+  color: #4f46e5;
+  width: 32px;
+  height: 32px;
+}
+
+.landing-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.landing-getstarted-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  padding: 0.5625rem 1.25rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.landing-getstarted-btn:hover {
+  background-color: #4338ca;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   HERO SECTION & DYNAMIC SLIDESHOW
+   ========================================================================== */
+.landing-hero-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 1.5rem 6rem;
+  text-align: center;
+  position: relative;
+}
+
+.landing-hero-content {
+  max-width: 920px;
+  margin: 0 auto;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Smooth Slide In Transition */
+.hero-slide-animated {
+  animation: heroSlideFade 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes heroSlideFade {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.landing-hero-heading {
+  font-size: 2.85rem;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+  margin-bottom: 2rem;
+  color: #0b5c75;
+}
+
+@media (min-width: 768px) {
+  .landing-hero-heading {
+    font-size: 4.5rem;
+  }
+}
+
+.landing-hero-description {
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: #4b5563;
+  max-width: 720px;
+  margin: 0 auto;
+  font-weight: 400;
+}
+
+@media (min-width: 768px) {
+  .landing-hero-description {
+    font-size: 1.1875rem;
+  }
+}
+
+/* Subtle Slide Indicators */
+.hero-slide-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 3rem;
+}
+
+.hero-dot-btn {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: #d1d5db;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-dot-btn:hover {
+  background-color: #9ca3af;
+}
+
+.hero-dot-btn.active {
+  width: 24px;
+  background-color: #4f46e5;
+}
